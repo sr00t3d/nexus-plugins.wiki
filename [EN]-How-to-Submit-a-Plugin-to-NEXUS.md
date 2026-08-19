@@ -1,5 +1,3 @@
-# 01. How to Submit a Plugin to NEXUS
-
 This guide walks you through developing, packaging, and publishing a new plugin to the official **NEXUS Central Plugins Registry**.
 
 ---
