@@ -1,5 +1,3 @@
-# 02. How to Update a Plugin in NEXUS
-
 This guide explains how to release and publish updates for an existing plugin in the **NEXUS Central Registry**.
 
 ---
