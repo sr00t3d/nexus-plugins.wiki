@@ -1,5 +1,3 @@
-# 01. Cómo Enviar un Plugin a NEXUS
-
 Esta guía le guiará a través del desarrollo, empaquetado y publicación de un nuevo plugin en el **Repositorio Central de NEXUS**.
 
 ---
